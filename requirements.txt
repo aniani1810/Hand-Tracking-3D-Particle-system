@@ -1,0 +1,9 @@
+# This project relies entirely on client-side dependencies via CDN (`three.min.js`, `@mediapipe/hands`).
+# However, you require a static HTTP server to test web camera features locally because of browser protocol restrictions.
+
+# Python (Native to most systems, simple HTTP hosting)
+python>=3.0
+
+# Node.js alternatives:
+# npm install -g http-server
+# npx serve
